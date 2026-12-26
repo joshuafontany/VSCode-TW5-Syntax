@@ -390,7 +390,7 @@
         "tiddlywiki": "5.4.1",
         "tm-grammars": "^1.32.9",
         "tm-themes": "^1.12.9",
-        "typescript": "7.0.2",
+        "typescript": "7.1.2",
         "vscode-jsp": "https://github.com/pthorsson/vscode-jsp",
         "vscode-tmgrammar-test": "^0.1.3"
     },
